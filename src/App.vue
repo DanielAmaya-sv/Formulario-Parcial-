@@ -8,7 +8,7 @@
       <label>Precio:</label>
       <input type="number" />
 
-      <label>Cantidad:</label>
+      <label>Cantidad deseada:</label>
       <input type="number" />
 
       <button type="submit">Registrar</button>
